@@ -3,7 +3,7 @@
 - **Mã đề:** 02
 - **Họ tên:** Tran Quang Long
 - **Lớp:** CNTT7
-- **Link repository:** 
+- **Link repository:**  https://github.com/ruymejj/HCM_KS25_CNTT7_TranQuangLong_002_IT301
 - **Hệ điều hành (Windows/macOS):** MacOS
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.5
 
